@@ -1,0 +1,350 @@
+body {
+    background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding-top: 70px;
+}
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.6s ease;
+}
+
+h2 {
+    text-align: center;
+    color: #c05275;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+th, td {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #f0c0d0;
+}
+
+th {
+    background-color: #c05275;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+tr:hover {
+    background-color: #ffe6eb;
+    transition: background-color 0.3s ease;
+}
+
+.btn, .btn-edit, .btn-delete {
+    display: inline-block;
+    padding: 9px 14px;
+    margin: 4px;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn {
+    background-color: #c05275;
+}
+
+.btn-edit {
+    background-color: #ff96ad;
+}
+
+.btn-delete {
+    background-color: #d45b78;
+}
+
+.btn:hover, .btn-edit:hover, .btn-delete:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.pertama {
+    margin: 120px auto;
+    width: 1500px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 35px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+    animation: slideUp 0.6s ease;
+    max-width: 1200px;
+}
+
+.pertama1 {
+    margin: 120px auto;
+    width: 500px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 35px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+    animation: slideUp 0.6s ease;
+}
+
+input[type=text],
+input[type=number],
+input[type=password],
+input[type=date],
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 14px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #c05275;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    background-color: #c05275;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #ff85a2;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #c05275;
+    font-weight: 500;
+}
+
+.back:hover {
+    text-decoration: underline;
+}
+
+.navbar {
+    background-color: #c05275;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: #ffe5ec;
+    text-align: center;
+    padding: 16px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #ff85a2;
+    color: white;
+}
+
+.navbar a.active {
+    background-color: #ffb3c6;
+    color: #fff;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    .container, .pertama {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    table, th, td {
+        font-size: 13px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        padding: 12px 14px;
+    }
+}
+.home-container {
+    text-align: center;
+    margin-top: 50px;
+    animation: fadeIn 0.6s ease;
+}
+
+.home-container h1 {
+    color: #c05275;
+    font-size: 2.2em;
+    margin-bottom: 8px;
+}
+
+.home-container .subtitle {
+    color: #c05275;
+    font-size: 1.1em;
+    margin-bottom: 40px;
+}
+
+.menu-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.menu-card {
+    background: #fff;
+    border-radius: 14px;
+    width: 260px;
+    padding: 25px 20px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.menu-card h2 {
+    color: #c05275;
+    margin-bottom: 10px;
+    font-size: 1.3em;
+}
+
+.menu-card p {
+    font-size: 0.95em;
+    color: #c05275;
+}
+
+.menu-card:hover {
+    background-color: #ffe5ec;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+.menu-card:nth-child(1) {
+    background: linear-gradient(135deg, #ff6ada, #fecfef);
+    animation-delay: 0.2s;
+}
+.menu-card:nth-child(2) {
+    background: linear-gradient(135deg, #f56ba4, #fed0ff);
+    animation-delay: 0.4s;
+}
+.menu-card:nth-child(3) {
+    background: linear-gradient(135deg, #ff67a6, #ffd1ff);
+    animation-delay: 0.6s;
+}
+.login-container {
+    margin: 120px auto;
+    width: 90%;
+    max-width: 400px; 
+    background: #fff;
+    border-radius: 14px;
+    padding: 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); 
+    animation: slideUp 0.6s ease;
+    text-align: center;
+}
+
+.login-container h2 {
+    color: #c05275;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+    letter-spacing: 0.5px;
+}
+
+.login-form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #333;
+    font-size: 14px;
+}
+
+.login-form input[type=text],
+.login-form input[type=password] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ffb3c6; 
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    transition: all 0.3s;
+}
+
+.login-form input[type=text]:focus,
+.login-form input[type=password]:focus {
+    border-color: #c05275; 
+    box-shadow: 0 0 5px rgba(192, 82, 117, 0.3); 
+    outline: none;
+}
+
+.login-form button {
+    width: 100%;
+    background-color: #c05275;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.login-form button:hover {
+    background-color: #ff85a2;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 500px) {
+    .login-container {
+        margin: 80px 5%;
+        width: 90%;
+        padding: 30px 20px;
+    }
+
+    .login-container h2 {
+        font-size: 1.5em;
+    }
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Perpustakaan Naisha</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_koneksi.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <a href="{{ url_for('dashboard') }}" class="{% if request.endpoint == 'dashboard' %}active{% endif %}">Home</a>
+        <a href="{{ url_for('buku') }}" class="{% if request.endpoint == 'buku' %}active{% endif %}">Buku</a>
+        <a href="{{ url_for('kategori') }}" class="{% if request.endpoint == 'kategori' %}active{% endif %}">Kategori</a>
+    </div>
+        <div class="home-container">
+        <h1>Selamat Datang !</h1>
+        <p class="subtitle">Selamat Datang Di Aplikasi Perpustakaan RFID</p><br>
+
+        <p class="subtitle">Silakan pilih menu di bawah ⬇️</p>
+        <div class="menu-grid">
+            <a href="{{ url_for('buku') }}" class="menu-card">
+                <h2>Buku</h2>
+                <p>Silahkan buka untuk melihat buku.</p>
+            </a>
+            <a href="{{ url_for('kategori') }}" class="menu-card">
+                <h2>Kategori</h2>
+                <p>Silahkan buka untuk melihat kategori.</p>
+            </a>
+    </div>
